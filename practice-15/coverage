@@ -1,0 +1,17 @@
+mode: set
+example.com/practice-15/internal/mathx/mathx.go:6.2,7.1 1 1
+example.com/practice-15/internal/mathx/mathx.go:10.2,10.12 1 1
+example.com/practice-15/internal/mathx/mathx.go:11.3,12.1 1 1
+example.com/practice-15/internal/mathx/mathx.go:13.2,13.19 1 1
+example.com/practice-15/internal/mathx/mathx.go:18.2,19.16 2 1
+example.com/practice-15/internal/mathx/mathx.go:20.3,20.13 1 1
+example.com/practice-15/internal/mathx/mathx.go:22.2,22.12 1 1
+example.com/practice-15/internal/stringsx/stringsx.go:5.2,5.13 1 1
+example.com/practice-15/internal/stringsx/stringsx.go:6.3,7.1 1 1
+example.com/practice-15/internal/stringsx/stringsx.go:8.2,8.19 1 1
+example.com/practice-15/internal/stringsx/stringsx.go:9.3,10.1 1 1
+example.com/practice-15/internal/stringsx/stringsx.go:11.2,11.16 1 1
+example.com/practice-15/internal/service/service.go:8.2,9.1 1 1
+example.com/practice-15/internal/service/service.go:13.2,14.16 2 1
+example.com/practice-15/internal/service/service.go:15.3,16.1 1 1
+example.com/practice-15/internal/service/service.go:17.2,17.18 1 1
